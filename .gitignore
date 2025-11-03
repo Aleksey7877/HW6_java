@@ -1,0 +1,6 @@
+﻿.idea/
+.qodo/
+.gradle/
+build/
+out/
+*.iml
